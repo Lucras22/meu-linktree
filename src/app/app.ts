@@ -24,7 +24,8 @@ export class AppComponent {
 
   videoProjects = [
     { title: 'Projeto Irrigaclima', youtubeId: 'Xfy9Bq4zL4k', thumb: 'assets/thumb1.png' },
-    { title: 'Sistema de Automação', youtubeId: 'ZOHgt51zj6o', thumb: 'assets/thumb2.png' }
+    { title: 'Sistema de Automação', youtubeId: 'ZOHgt51zj6o', thumb: 'assets/thumb2.png' },
+    { title: 'RuminShield: Coleira Inteligente', youtubeId: 'sXs6UMmANbw', thumb: 'assets/thumb3.png' }
   ];
 
   activeVideo: string | null = null;
