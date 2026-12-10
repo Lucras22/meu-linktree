@@ -4,34 +4,46 @@ import { CommonModule } from '@angular/common';
 import { ProfileHeader } from './components/profile-header/profile-header';
 import { SocialLinks } from './components/social-links/social-links';
 import { LinkCardComponent } from './components/link-card/link-card';
-import { PortfolioCard } from './components/portfolio-card/portfolio-card';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, ProfileHeader, SocialLinks, LinkCardComponent, PortfolioCard],
+  imports: [CommonModule, ProfileHeader, SocialLinks, LinkCardComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class AppComponent {
   profile = {
     name: 'Lucas Galindo',
-    title: 'CEO e Fundador Genesis Hitech',
-    image: 'assets/locasgenesis.png', // Coloque sua foto aqui
-    logoGenesis: 'assets/logo.png',
-    linkGenesis: 'https://genesishitech.com.br/'
+    title: 'Dev Sênior · Código que vende',
+    bio: 'Checkout, segurança e tecnologia aplicada a vendas.',
+    image: 'assets/foto.jpg',
+    company: 'The NorthScale',
+    companyLogo: 'assets/northscale.png',
+    companyLink: 'https://bio.thenorthscales.com/'
   };
 
-  videoProjects = [
-    { title: 'Projeto Irrigaclima', youtubeId: 'Xfy9Bq4zL4k', thumb: 'assets/thumb1.png' },
-    { title: 'Sistema de Automação', youtubeId: 'ZOHgt51zj6o', thumb: 'assets/thumb2.png' },
-    { title: 'RuminShield: Coleira Inteligente', youtubeId: 'sXs6UMmANbw', thumb: 'assets/thumb3.png' }
+  links = [
+    {
+      icon: 'bi-instagram',
+      title: 'Siga no Instagram',
+      subtitle: '@dev.lucasgalindo · dicas, análises e bastidores',
+      url: 'https://www.instagram.com/dev.lucasgalindo',
+      highlight: true
+    },
+    {
+      icon: 'bi-globe2',
+      title: 'The NorthScale',
+      subtitle: 'Onde eu trabalho hoje como Dev Sênior',
+      url: 'https://bio.thenorthscales.com/',
+      highlight: false
+    },
+    {
+      icon: 'bi-whatsapp',
+      title: 'Vamos conversar',
+      subtitle: 'Parcerias, contato profissional e dúvidas',
+      url: 'https://api.whatsapp.com/send?phone=5588981092374',
+      highlight: false
+    }
   ];
-
-  activeVideo: string | null = null;
-
-  toggleVideo(videoId: string) {
-    // Se clicar no mesmo vídeo, ele fecha. Se clicar em outro, ele troca.
-    this.activeVideo = this.activeVideo === videoId ? null : videoId;
-  }
 }

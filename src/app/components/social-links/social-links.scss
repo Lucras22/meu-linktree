@@ -18,11 +18,11 @@
     transition: all 0.3s ease;
 
     &:hover {
-      background: rgba(0, 255, 136, 0.1);
-      border-color: #00ff88;
-      color: #00ff88;
+      background: rgba(50, 205, 50, 0.15);
+      border-color: #32CD32;
+      color: #32CD32;
       transform: translateY(-5px);
-      box-shadow: 0 5px 15px rgba(0, 255, 136, 0.2);
+      box-shadow: 0 5px 15px rgba(50, 205, 50, 0.3);
     }
   }
 }
