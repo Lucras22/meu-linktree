@@ -16,7 +16,7 @@ export class AppComponent {
   profile = {
     name: 'Lucas Galindo',
     title: 'Dev Sênior · Código que vende',
-    bio: 'Checkout, segurança e tecnologia aplicada a vendas.',
+    bio: 'Direct Response · Mercado Digital',
     image: 'assets/foto.jpg',
     company: 'The NorthScale',
     companyLogo: 'assets/northscale.png',
@@ -42,7 +42,7 @@ export class AppComponent {
       icon: 'bi-whatsapp',
       title: 'Vamos conversar',
       subtitle: 'Parcerias, contato profissional e dúvidas',
-      url: 'https://api.whatsapp.com/send?phone=5588981092374',
+      url: 'https://api.whatsapp.com/send?phone=5588982146866',
       highlight: false
     }
   ];
