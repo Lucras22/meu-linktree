@@ -1,18 +1,10 @@
-<div class="card-container">
-  <div class="card-header" (click)="clickCard.emit()">
-    <i class="bi bi-play-circle-fill"></i>
-    <span>{{ item.title }}</span>
-    <i class="bi" [ngClass]="isOpen ? 'bi-chevron-up' : 'bi-chevron-down'"></i>
+<a [href]="item.url" target="_blank" rel="noopener" class="link-card" [class.highlight]="item.highlight">
+  <div class="icon-box">
+    <i class="bi" [ngClass]="item.icon"></i>
   </div>
-
-  @if (isOpen) {
-    <div class="video-body">
-      <iframe 
-        [src]="getSafeUrl(item.youtubeId)" 
-        frameborder="0" 
-        allow="autoplay; encrypted-media" 
-        allowfullscreen>
-      </iframe>
-    </div>
-  }
-</div>
+  <div class="text-box">
+    <span class="title">{{ item.title }}</span>
+    <span class="subtitle">{{ item.subtitle }}</span>
+  </div>
+  <i class="bi bi-arrow-up-right-circle arrow"></i>
+</a>

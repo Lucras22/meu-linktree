@@ -1,8 +1,10 @@
 <div class="header">
-  <img [src]="data.image" alt="Profile" class="profile-img">
+  <img [src]="data.image" [alt]="'Foto de ' + data.name" class="profile-img">
   <h1>{{ data.name }}</h1>
   <p>{{ data.title }}</p>
-  <a [href]="data.linkGenesis" target="_blank" class="genesis-link">
-    <img [src]="data.logoGenesis" alt="Genesis Hitech">
+  <span class="bio">{{ data.bio }}</span>
+  <a [href]="data.companyLink" target="_blank" rel="noopener" class="company-link">
+    <span>Dev Sênior na</span>
+    <img [src]="data.companyLogo" [alt]="data.company">
   </a>
 </div>
